@@ -1,1 +1,1 @@
-This page has been moved to [my new project repo!](https://github.com/applebynj/appleby-noah-webdev-project/wiki/Prototype)!
+This page has been moved to [my new project repo](https://github.com/applebynj/appleby-noah-webdev-project/wiki/Prototype)!
